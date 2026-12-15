@@ -1,4 +1,4 @@
-FROM registry.dp.tech/dptech/ubuntu:ubuntu24.04-py3.12
+FROM python:3.12-slim
 WORKDIR /opt/harness
 COPY build/harness.py /opt/harness/harness.py
 COPY build/run.sh /opt/harness/run.sh
